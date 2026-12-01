@@ -1,0 +1,54 @@
+{
+  "adapters": [
+    {
+      "id": "adapter-a",
+      "kind": "mount",
+      "fromFrameTag": "frame-M1",
+      "toPartTag": "part-P2"
+    },
+    {
+      "id": "adapter-b",
+      "kind": "seatpost",
+      "fromFrameTag": "tube-S2",
+      "toPartTag": "post-S1"
+    },
+    {
+      "id": "adapter-c",
+      "kind": "seatpost",
+      "fromFrameTag": "tube-S2",
+      "toPartTag": "post-S1"
+    },
+    {
+      "id": "adapter-d",
+      "kind": "shell",
+      "fromFrameTag": "part-H2",
+      "toPartTag": "frame-H1"
+    }
+  ],
+  "connections": [
+    {
+      "name": "Front hub",
+      "kind": "axle",
+      "frameTag": "axle-T1",
+      "partTag": "axle-T1"
+    },
+    {
+      "name": "Rear mount",
+      "kind": "mount",
+      "frameTag": "frame-M1",
+      "partTag": "part-P2"
+    },
+    {
+      "name": "Seatpost",
+      "kind": "seatpost",
+      "frameTag": "tube-S2",
+      "partTag": "post-S1"
+    },
+    {
+      "name": "Drive shell",
+      "kind": "shell",
+      "frameTag": "frame-H1",
+      "partTag": "part-H2"
+    }
+  ]
+}
