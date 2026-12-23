@@ -31,3 +31,9 @@ dimensions, loads, clearances, or manufacturer compatibility.
 
 After building, run `python check.py` with Python 3.11 or newer.
 The checks cover the sample, edge cases, and invalid inputs.
+
+## Report field `reverseOnlyConnections`
+
+Connections with only reverse-direction adapters in the catalog, in request order.
+
+Every JSON object must have unique field names, including nested records.
